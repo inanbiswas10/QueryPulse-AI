@@ -1,0 +1,25 @@
+# Python & Virtual Environments
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Environment & Secrets
+.env
+.env.local
+
+# DuckDB & Local Data Artifacts
+*.duckdb
+*.duckdb.wal
+
+# Frontend / Node
+node_modules/
+.next/
+out/
+
+# OS & Editor
+.DS_Store
+Thumbs.db
+.vscode/
